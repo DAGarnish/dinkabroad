@@ -58,7 +58,7 @@ const localDinkDays = [
   {
     label: "Day 1 · Friday",
     title: "Arrival & warm-up",
-    text: "Fly into Málaga and make your way to our hotel near the courts, around 25 minutes from the airport. Check in, meet the group and warm up with open play in the afternoon.",
+    text: "Fly into Málaga and make your way to our quality 4★ hotel near the courts, around 25 minutes from the airport. Check in, meet the group and warm up with open play in the afternoon.",
   },
   {
     label: "Day 2 · Saturday",
@@ -86,7 +86,7 @@ const longHaulLobDays = [
   {
     label: "Day 1 · Friday",
     title: "Arrival & warm-up",
-    text: "Private transfer from Málaga Airport to our hotel near the courts. Check in and warm up with open play in the afternoon, then join the group for a “Bienvenidos” welcome reception.",
+    text: "Private transfer from Málaga Airport to our quality 4★ hotel near the courts. Check in and warm up with open play in the afternoon, then join the group for a “Bienvenidos” welcome reception.",
   },
   {
     label: "Day 2 · Saturday",
@@ -106,7 +106,7 @@ const longHaulLobDays = [
   {
     label: "Day 5 · Tuesday",
     title: "Gibraltar, then on to Algeciras",
-    text: "Check out after breakfast and our private coach heads down the coast to Gibraltar. Ride up the Rock to meet the Barbary macaques, explore St Michael's Cave and take in the views across the Strait to Africa, then wander down Main Street. In the evening, check in to our hotel in downtown Algeciras, your base for two nights.",
+    text: "Check out after breakfast and our private coach heads down the coast to Gibraltar. Ride up the Rock to meet the Barbary macaques, explore St Michael's Cave and take in the views across the Strait to Africa, then wander down Main Street. In the evening, check in to our 4★ hotel in downtown Algeciras, your base for two nights.",
   },
   {
     label: "Day 6 · Wednesday",
@@ -115,8 +115,8 @@ const longHaulLobDays = [
   },
   {
     label: "Day 7 · Thursday",
-    title: "Picasso's Málaga",
-    text: "Our private coach takes you and your luggage along the coast to Málaga, your base for the last two nights. In the afternoon, a guided walk with a local guide: the Moorish Alcazaba fortress and the Roman theatre beneath it, the cathedral and the Picasso Museum in the city of his birth.",
+    title: "Picasso's Málaga & a flamenco evening",
+    text: "Our private coach takes you and your luggage along the coast to Málaga, your base for the last two nights. In the afternoon, a guided walk with a local guide: the Moorish Alcazaba fortress and the Roman theatre beneath it, the cathedral and the Picasso Museum in the city of his birth. In the evening, a flamenco show at an intimate tablao in the old town.",
   },
   {
     label: "Day 8 · Friday",
@@ -132,7 +132,7 @@ const longHaulLobDays = [
 
 const localDinkIncluded = [
   "Small group of max 16 players",
-  "4 nights in a hotel near the courts, with breakfast",
+  "4 nights in a quality 4★ hotel near the courts, with breakfast",
   "2 × 90-minute coaching sessions, grouped by level",
   "A fun tournament with local players",
   "Open play on 8 floodlit courts",
@@ -143,11 +143,12 @@ const localDinkIncluded = [
 const longHaulLobIncluded = [
   "Everything in Local Dink, plus:",
   "“Bienvenidos” welcome reception",
-  "4 nights near the courts, 2 in Algeciras and 2 in Málaga",
+  "8 nights in quality 4★ hotels: 4 near the courts, 2 in Algeciras and 2 in Málaga",
   "Private coach for every transfer and day trip",
   "Day trip to Gibraltar",
   "Day trip to Tangier, Morocco, with the ferry across the Strait",
   "Guided walk in Málaga: Alcazaba, cathedral & Picasso Museum",
+  "Flamenco evening in Málaga",
   "Day trip to Nerja and Frigiliana",
   "“Hasta Luego Fiesta” farewell dinner and party",
   "Airport transfers to and from Málaga",
@@ -169,7 +170,7 @@ const trips = [
     eyebrow: "Long-Haul Lob · 9 days · Friday to Saturday",
     title: "Long-Haul Lob: 9 days of pickleball, Gibraltar, Tangier & Málaga",
     intro:
-      "For players coming from further afield. Four days of pickleball by the coast, then Gibraltar, a day in Morocco, Málaga and Nerja, with a private coach, local guides and airport transfers.",
+      "For players coming from further afield. Four days of pickleball by the coast, then Gibraltar, a day in Morocco, Málaga with a flamenco evening, and Nerja, with a private coach, local guides and airport transfers.",
     days: longHaulLobDays,
     included: longHaulLobIncluded,
     bg: "bg-sand",
@@ -185,7 +186,7 @@ const faqs: FaqItem[] = [
   {
     question: "What's the difference between Local Dink and Long-Haul Lob?",
     answer:
-      "Local Dink is 5 days, Friday to Tuesday: coaching, a tournament and afternoon outings to Marbella, Benahavís and Estepona. Long-Haul Lob is 9 days: the same pickleball, then two nights in Algeciras with day trips to Gibraltar and Tangier in Morocco, and two nights in Málaga with a day trip to Nerja, plus airport transfers and a farewell fiesta.",
+      "Local Dink is 5 days, Friday to Tuesday: coaching, a tournament and afternoon outings to Marbella, Benahavís and Estepona. Long-Haul Lob is 9 days: the same pickleball, then two nights in Algeciras with day trips to Gibraltar and Tangier in Morocco, and two nights in Málaga with a flamenco evening and a day trip to Nerja, plus airport transfers and a farewell fiesta.",
   },
   {
     question: "Where exactly will we play?",
@@ -307,7 +308,7 @@ export default async function CostaDelSolPage({ params }: { params: Promise<{ en
             coming soon. Register your interest and you&rsquo;ll be the first to hear.
           </p>
           <ul className="mt-8 flex flex-wrap gap-2 text-sm">
-            {["5 or 9 days", "8 floodlit courts", "Max 16 players", "Sun almost all year"].map((f) => (
+            {["5 or 9 days", "Quality 4★ hotels", "8 floodlit courts", "Max 16 players"].map((f) => (
               <li key={f} className="flex items-center gap-2 rounded-full bg-cream/10 px-4 py-2 backdrop-blur">
                 <Check className="text-ball" />
                 {f}
