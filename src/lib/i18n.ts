@@ -30,7 +30,9 @@ export function language(lang: Lang) {
   return languages.find((l) => l.site === siteOf(lang))!;
 }
 
-export type RetreatChoice = "Local Dink" | "Long-Haul Lob" | "Costa del Sol";
+export type RetreatChoice = "Local Dink" | "Long-Haul Lob";
+/** Where the retreat runs. Only the English site offers a choice for now, as the Costa del Sol page is English only. */
+export type Destination = "Costa Daurada" | "Costa del Sol";
 
 const en = {
   home: "/",

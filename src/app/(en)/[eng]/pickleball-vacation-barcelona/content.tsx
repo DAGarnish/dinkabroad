@@ -247,6 +247,7 @@ export function LongHaulLob({ currency }: { currency: Currency }) {
         title="Ready for the pickleball trip of a lifetime?"
         intro="Request the full itinerary, dates and availability with no obligation. We'll get back to you personally within 24 hours."
         defaultRetreat="Long-Haul Lob"
+        defaultDestination="Costa Daurada"
         defaultPhoneCode="+1"
       />
     </div>

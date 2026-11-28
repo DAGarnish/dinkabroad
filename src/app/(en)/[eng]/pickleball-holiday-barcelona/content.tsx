@@ -263,6 +263,7 @@ export async function LocalDink({ currency }: { currency: Currency }) {
         title="Ready for your pickleball holiday in Barcelona?"
         intro="Request all the info with no strings attached: programme, dates, pricing and availability. We'll get back to you personally within 24 hours."
         defaultRetreat="Local Dink"
+        defaultDestination="Costa Daurada"
         defaultPhoneCode="+44"
       />
     </>

@@ -2,15 +2,14 @@
 
 import { useActionState, useEffect, useState } from "react";
 import { submitEnquiry, type EnquiryState } from "@/app/actions";
-import { type Lang, type RetreatChoice, siteOf, ui } from "@/lib/i18n";
+import { type Destination, type Lang, type RetreatChoice, siteOf, ui } from "@/lib/i18n";
 import { StartDatePicker } from "./StartDatePicker";
 
 type Props = {
   lang: Lang;
   defaultRetreat?: RetreatChoice | "";
+  defaultDestination?: Destination | "";
   defaultPhoneCode?: string;
-  /** The start-date picker lists Barcelona retreat dates, so pages for other trips hide it. */
-  showDates?: boolean;
 };
 
 const phoneCodes = [
@@ -37,8 +36,13 @@ const input =
 
 const initialState: EnquiryState = { status: "idle" };
 
-export function EnquiryForm({ lang, defaultRetreat = "", defaultPhoneCode = "+44", showDates = true }: Props) {
+export function EnquiryForm({ lang, defaultRetreat = "", defaultDestination = "", defaultPhoneCode = "+44" }: Props) {
   const t = ui(lang).form;
+  // The Costa del Sol page is English only for now, so only the English form asks which coast.
+  const asksDestination = siteOf(lang) === "en";
+  const [destination, setDestination] = useState(defaultDestination);
+  // The start-date picker lists Costa Daurada dates; Costa del Sol dates aren't set yet.
+  const showDates = destination !== "Costa del Sol";
   const [state, action, pending] = useActionState(submitEnquiry, initialState);
   // The success state we've already moved on from, so the empty form shows again.
   const [dismissed, setDismissed] = useState<EnquiryState | null>(null);
@@ -106,11 +110,25 @@ export function EnquiryForm({ lang, defaultRetreat = "", defaultPhoneCode = "+44
             <option value="">{t.whichRetreat}</option>
             <option>Local Dink</option>
             <option>Long-Haul Lob</option>
-            {/* The Costa del Sol page is English only for now. */}
-            {siteOf(lang) === "en" && <option>Costa del Sol</option>}
             <option>{t.notSure}</option>
           </select>
         </label>
+        {asksDestination && (
+          <label className="block">
+            <span className="sr-only">Where?</span>
+            <select
+              name="destination"
+              value={destination}
+              onChange={(e) => setDestination(e.target.value as Destination | "")}
+              className={input}
+            >
+              <option value="">Where? Costa Daurada or Costa del Sol</option>
+              <option value="Costa Daurada">Costa Daurada, near Barcelona</option>
+              <option value="Costa del Sol">Costa del Sol, near Málaga</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
+          </label>
+        )}
         <label className="block">
           <span className="sr-only">{t.level}</span>
           <select name="level" defaultValue="" className={input}>
@@ -120,7 +138,7 @@ export function EnquiryForm({ lang, defaultRetreat = "", defaultPhoneCode = "+44
             ))}
           </select>
         </label>
-        <label className="block sm:col-span-2">
+        <label className={asksDestination ? "block" : "block sm:col-span-2"}>
           <span className="sr-only">{t.people}</span>
           <select name="travellers" defaultValue="" className={input}>
             <option value="">{t.howMany}</option>

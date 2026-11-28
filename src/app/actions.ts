@@ -63,6 +63,10 @@ export async function submitEnquiry(_prev: EnquiryState, formData: FormData): Pr
     fields.map((key) => [key, String(formData.get(key) ?? "").trim().slice(0, 2000)]),
   ) as Record<(typeof fields)[number], string>;
 
+  // The English form also asks which coast; it's saved with the retreat, e.g. "Local Dink · Costa del Sol".
+  const destination = String(formData.get("destination") ?? "").trim().slice(0, 100);
+  data.retreat = [data.retreat, destination].filter(Boolean).join(" · ");
+
   if (!data.firstName || !data.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
     return { status: "error", message: reply.invalid };
   }

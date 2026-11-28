@@ -8,7 +8,7 @@ import clubAerial from "@/assets/images/pickleball-club-coma-ruga-aerial.jpg";
 import courts from "@/assets/images/pickleball-courts-coma-ruga.jpg";
 import sagrada from "@/assets/images/sagrada-familia.jpg";
 import tarragona from "@/assets/images/tarragona-amphitheatre.jpg";
-import { type Lang, type RetreatChoice, language, ui } from "@/lib/i18n";
+import { type Destination, type Lang, type RetreatChoice, language, ui } from "@/lib/i18n";
 import { type Currency, convertPrice } from "@/lib/fx";
 import { type Retreat, formatPrice } from "@/lib/retreats";
 import { hotel } from "@/lib/site";
@@ -378,15 +378,15 @@ export function EnquirySection({
   title,
   intro,
   defaultRetreat,
+  defaultDestination,
   defaultPhoneCode,
-  showDates,
 }: {
   lang: Lang;
   title: string;
   intro: string;
   defaultRetreat?: RetreatChoice;
+  defaultDestination?: Destination;
   defaultPhoneCode?: string;
-  showDates?: boolean;
 }) {
   const t = ui(lang).enquiry;
   return (
@@ -410,7 +410,12 @@ export function EnquirySection({
           </ul>
           <WhatsAppButton label={t.whatsapp} message={t.whatsappMessage} />
         </div>
-        <EnquiryForm lang={lang} defaultRetreat={defaultRetreat} defaultPhoneCode={defaultPhoneCode} showDates={showDates} />
+        <EnquiryForm
+          lang={lang}
+          defaultRetreat={defaultRetreat}
+          defaultDestination={defaultDestination}
+          defaultPhoneCode={defaultPhoneCode}
+        />
       </Container>
     </section>
   );
