@@ -63,7 +63,7 @@ const localDinkDays = [
   {
     label: "Day 2 · Saturday",
     title: "Coaching, then Marbella & Puerto Banús",
-    text: "Your first 90-minute coaching session, followed by open play. In the afternoon, join your host in Marbella's whitewashed old town and the Plaza de los Naranjos, then stroll along the superyachts and designer boutiques of Puerto Banús.",
+    text: "Your first 90-minute coaching session, followed by open play. In the afternoon, our minibus takes you and your host to Marbella's whitewashed old town and the Plaza de los Naranjos, then stroll along the superyachts and designer boutiques of Puerto Banús.",
   },
   {
     label: "Day 3 · Sunday",
@@ -136,7 +136,7 @@ const localDinkIncluded = [
   "2 × 90-minute coaching sessions, grouped by level",
   "A fun tournament with local players",
   "Open play on 8 floodlit courts",
-  "3 hosted afternoon outings: Marbella & Puerto Banús, Benahavís and Estepona",
+  "3 hosted afternoon outings, with transport: Marbella & Puerto Banús, Benahavís and Estepona",
   "Personal support from the Dink Abroad team",
 ];
 
@@ -159,7 +159,7 @@ const trips = [
     eyebrow: "Local Dink · 5 days · Friday to Tuesday",
     title: "Local Dink: a 5-day pickleball holiday on the Costa del Sol",
     intro:
-      "A long weekend for players from the UK and Europe. Mornings of coaching, match play and a tournament in Mijas; afternoons out with your host along the coast.",
+      "A long weekend for players from the UK and Europe. Mornings of coaching, match play and a tournament in Mijas; afternoons out along the coast with your host, transport included.",
     days: localDinkDays,
     included: localDinkIncluded,
     bg: "",
