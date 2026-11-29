@@ -54,12 +54,12 @@ const reasons = [
     text: "Une vraie attention de la part des coachs et plein de nouveaux partenaires de jeu. Idéal si vous venez seul.",
   },
   {
-    title: "Escapades l’après-midi",
+    title: "Des après-midi à la carte",
     text: (
       <>
         <TownLink town="sitges" lang="fr">Sitges</TownLink>,{" "}
         <TownLink town="tarragona" lang="fr">Tarragone</TownLink> et{" "}
-        <TownLink town="reus" lang="fr">Reus</TownLink> sont à quelques minutes de train. Un hôte de Dink Abroad vous accompagne, vous montre ses adresses préférées, puis vous laisse flâner à votre rythme.
+        <TownLink town="reus" lang="fr">Reus</TownLink> sont tout près. Nous choisissons un après-midi pour chaque sortie, pour que tous les volontaires partent ensemble, et nous organisons le transport (environ 30 € par personne aller-retour). Envie de rester au bord de la piscine ? Faites-vous plaisir : vous ne payez que les sorties auxquelles vous participez.
       </>
     ),
   },
@@ -74,17 +74,17 @@ const days = [
   {
     label: "Jour 2 · Samedi",
     title: "Coaching et jeu libre",
-    text: "Votre première séance de coaching de 90 minutes, puis jeu libre. L’après-midi est à vous : restez à la plage ou prenez le train pour Sitges avec votre hôte.",
+    text: "Votre première séance de coaching de 90 minutes, puis jeu libre. L’après-midi est à vous : restez à la plage ou rejoignez le groupe pour la sortie facultative à Sitges.",
   },
   {
     label: "Jour 3 · Dimanche",
     title: "Place à la pratique",
-    text: "Deuxième séance de coaching, puis de nombreux matchs contre différents adversaires pour ancrer ce que vous avez appris. L’après-midi, escapade tranquille à Tarragone la romaine avec votre hôte.",
+    text: "Deuxième séance de coaching, puis de nombreux matchs contre différents adversaires pour ancrer ce que vous avez appris. L’après-midi, sortie facultative en groupe à Tarragone la romaine.",
   },
   {
     label: "Jour 4 · Lundi",
     title: "Jour de tournoi",
-    text: "Mettez vos progrès à l’épreuve lors d’un tournoi amical et disputé avec vos compagnons de voyage et des joueurs locaux. Passez le dernier après-midi à Reus avec votre hôte, ou à la plage.",
+    text: "Mettez vos progrès à l’épreuve lors d’un tournoi amical et disputé avec vos compagnons de voyage et des joueurs locaux. Passez le dernier après-midi lors de la sortie facultative à Reus, ou à la plage.",
   },
   {
     label: "Jour 5 · Mardi",
@@ -100,7 +100,7 @@ const included = [
   "1 tournoi amical avec les autres voyageurs et des joueurs locaux",
   "Jeu libre sur les terrains",
   "Petit groupe de 16 joueurs maximum",
-  "3 sorties détendues l’après-midi à Sitges, Tarragone et Reus, accompagnées par l’équipe Dink Abroad",
+  "Sorties facultatives l’après-midi à Sitges, Tarragone et Reus, planifiées et organisées pour vous",
   "Accompagnement personnalisé de l’équipe Dink Abroad",
 ];
 
@@ -128,12 +128,12 @@ const faqs: FaqItem[] = [
   {
     question: "Qu’est-ce qui est inclus ou non ?",
     answer:
-      "Inclus : 4 nuits en chambre twin ou individuelle, petit-déjeuner tous les jours, 2 séances de coaching, un tournoi, le jeu libre et 3 sorties accompagnées l’après-midi. Non inclus : vols, transferts aéroport, déjeuners, dîners, boissons, billets de train et entrées lors des sorties, et assurance voyage.",
+      "Inclus : 4 nuits en chambre twin ou individuelle, petit-déjeuner tous les jours, 2 séances de coaching, un tournoi, le jeu libre et des sorties facultatives l’après-midi, organisées pour vous. Non inclus : vols, transferts aéroport, transport lors des sorties facultatives (environ 30 € par personne aller-retour), entrées, déjeuners, dîners, boissons et assurance voyage.",
   },
   {
-    question: "Les sorties de l’après-midi sont-elles des visites guidées ?",
+    question: "Les sorties de l’après-midi sont-elles incluses ?",
     answer:
-      "Pas vraiment, et c’est tout l’intérêt. Un membre de l’équipe Dink Abroad vient avec le groupe, s’assure que tout le monde prend le bon train, vous montre ses adresses préférées et le meilleur endroit pour boire un verre, puis vous laisse flâner à votre rythme. Toutes les sorties sont facultatives : si vous préférez rester à la plage, aucun problème. Les billets de train, les entrées et les repas se paient sur place et ne sont pas inclus.",
+      "Elles sont facultatives, et c’est voulu. Certains joueurs veulent découvrir Sitges, Tarragone et Reus ; d’autres ne veulent rien faire de plus fatigant que s’allonger au bord de la piscine. Nous choisissons donc le meilleur après-midi pour chaque sortie, pour que tous ceux qui le souhaitent partent ensemble, et nous organisons le transport. Comptez environ 30 € par personne aller-retour, selon le nombre de participants, et vous ne payez que si vous venez. Ainsi, personne ne paie une excursion qu’il préfère manquer. Les entrées et les repas se paient sur place.",
   },
   {
     question: "Comment et quand payer ?",
@@ -230,9 +230,9 @@ export default function VacancesPickleballPage() {
               className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-lg"
             />
             <p className="text-sm text-stone">
-              Sorties l’après-midi : <TownLink town="sitges" lang="fr">Sitges</TownLink>,{" "}
+              Sorties facultatives l’après-midi : <TownLink town="sitges" lang="fr">Sitges</TownLink>,{" "}
               <TownLink town="tarragona" lang="fr">Tarragone</TownLink> et{" "}
-              <TownLink town="reus" lang="fr">Reus</TownLink> sont à un court trajet en train, avec un hôte de Dink Abroad pour vous faire découvrir les lieux.
+              <TownLink town="reus" lang="fr">Reus</TownLink> sont tout près. Nous choisissons l’après-midi et organisons le transport ; vous décidez sur le moment.
             </p>
           </div>
         </Container>
@@ -242,7 +242,7 @@ export default function VacancesPickleballPage() {
         retreat={localDinkFr}
         lang="fr"
         included={included}
-        notIncluded="vols, transferts aéroport, déjeuners, dîners, boissons et assurance voyage."
+        notIncluded="vols, transferts aéroport, transport lors des sorties facultatives l’après-midi (environ 30 € par personne aller-retour), déjeuners, dîners, boissons et assurance voyage."
         terms={[
           "Tous les prix sont en euros (EUR). Les montants en livres et en dollars sont indicatifs, au dernier taux de change.",
           "Coaching en anglais et en espagnol.",

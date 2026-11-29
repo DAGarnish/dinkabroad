@@ -57,7 +57,7 @@ export const localDink: Retreat = {
     "2 × 90-minute coaching sessions",
     "Fun tournament with the locals",
     "Luxurious beachfront 4★ hotel",
-    "3 hosted afternoon outings",
+    "Optional afternoon outings, organised for you",
     "Open play pickleball every day",
   ],
 };
@@ -129,7 +129,7 @@ export const localDinkEs: Retreat = {
     "2 sesiones de entrenamiento de 90 minutos",
     "Torneo amistoso con los locales",
     "Hotel 4★ de lujo en primera línea",
-    "3 salidas de tarde con anfitrión",
+    "Salidas de tarde opcionales, organizadas por nosotros",
     "Juego libre todos los días",
   ],
 };
@@ -196,7 +196,7 @@ export const localDinkFr: Retreat = {
     "2 séances de coaching de 90 min",
     "Tournoi amical avec les locaux",
     "Hôtel 4★ de luxe en bord de mer",
-    "3 sorties accompagnées l’après-midi",
+    "Sorties facultatives l’après-midi, organisées pour vous",
     "Jeu libre tous les jours",
   ],
 };
@@ -263,7 +263,7 @@ export const localDinkDe: Retreat = {
     "2 × 90 Minuten Training",
     "Lockeres Turnier mit Einheimischen",
     "Luxuriöses 4★-Hotel direkt am Strand",
-    "3 begleitete Nachmittagsausflüge",
+    "Optionale Nachmittagsausflüge, von uns organisiert",
     "Jeden Tag freies Spiel",
   ],
 };
@@ -330,7 +330,7 @@ export const localDinkNl: Retreat = {
     "2 × 90 minuten training",
     "Gezellig toernooi met de locals",
     "Luxe 4★-hotel aan het strand",
-    "3 middaguitstapjes met een host",
+    "Optionele middaguitstapjes, door ons geregeld",
     "Elke dag vrij spel",
   ],
 };

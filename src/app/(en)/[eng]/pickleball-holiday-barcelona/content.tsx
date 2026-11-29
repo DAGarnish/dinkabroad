@@ -54,12 +54,12 @@ const reasons = [
     text: "Personal attention from the coaches and plenty of new playing partners. Perfect if you're coming solo.",
   },
   {
-    title: "Relaxed afternoon outings",
+    title: "Afternoons, your way",
     text: (
       <>
         <TownLink town="sitges" lang="en-GB">Sitges</TownLink>,{" "}
         <TownLink town="tarragona" lang="en-GB">Tarragona</TownLink> and{" "}
-        <TownLink town="reus" lang="en-GB">Reus</TownLink> are all short train rides away. A Dink Abroad host comes along to show you around, then you're free to wander.
+        <TownLink town="reus" lang="en-GB">Reus</TownLink> are all close by. We pick an afternoon for each so everyone who&rsquo;s keen goes together, and we arrange the transport (around €30 per person return). Rather lounge by the pool? Do exactly that: you only pay for the outings you join.
       </>
     ),
   },
@@ -74,17 +74,17 @@ const days = [
   {
     label: "Day 2 · Saturday",
     title: "Coaching & open play",
-    text: "Your first 90-minute coaching session, followed by open play. The afternoon is yours: stay on the beach, or hop on the train to Sitges with your host.",
+    text: "Your first 90-minute coaching session, followed by open play. The afternoon is yours: stay on the beach, or join the group on our optional outing to Sitges.",
   },
   {
     label: "Day 3 · Sunday",
     title: "Put it into practice",
-    text: "Coaching session number two, then plenty of match play against different opponents to lock in what you've learned. In the afternoon, join your host for a relaxed trip to Roman Tarragona.",
+    text: "Coaching session number two, then plenty of match play against different opponents to lock in what you've learned. In the afternoon, there's an optional group outing to Roman Tarragona.",
   },
   {
     label: "Day 4 · Monday",
     title: "Tournament day",
-    text: "Test your skills in a fun, competitive tournament with your fellow travellers and local players. Spend your last afternoon in Reus with your host, or on the beach.",
+    text: "Test your skills in a fun, competitive tournament with your fellow travellers and local players. Spend your last afternoon on the optional outing to Reus, or on the beach.",
   },
   {
     label: "Day 5 · Tuesday",
@@ -100,7 +100,7 @@ const included = [
   "1 fun tournament with fellow travellers and locals",
   "Free play on the courts",
   "Small group of max 16 players",
-  "3 relaxed afternoon outings to Sitges, Tarragona and Reus, hosted by the Dink Abroad team",
+  "Optional afternoon outings to Sitges, Tarragona and Reus, planned and organised for you",
   "Personal support from the Dink Abroad team",
 ];
 
@@ -123,12 +123,12 @@ const faqsWith = (singlePrice: string): FaqItem[] => [
   {
     question: "What is and isn't included?",
     answer:
-      "Included: 4 nights' accommodation in a twin or single room, daily breakfast, 2 coaching sessions, a tournament, free play and 3 hosted afternoon outings. Not included: flights, airport transfers, lunches, dinners, drinks, train tickets and entry fees on the outings, and travel insurance.",
+      "Included: 4 nights' accommodation in a twin or single room, daily breakfast, 2 coaching sessions, a tournament, free play, and optional afternoon outings planned and organised for you. Not included: flights, airport transfers, transport on the optional outings (around €30 per person return), entry fees, lunches, dinners, drinks and travel insurance.",
   },
   {
-    question: "Are the afternoon trips guided tours?",
+    question: "Are the afternoon outings included?",
     answer:
-      "Not quite, and that's the point. One of the Dink Abroad team comes along, makes sure everyone gets on the right train, shows you their favourite spots and the best place for a drink, then lets you wander at your own pace. Every outing is optional, so if you'd rather stay on the beach, that's fine too. Train tickets, entry fees and food are paid locally and aren't included.",
+      "They're optional, and that's deliberate. Some players want to see Sitges, Tarragona and Reus; others want nothing more strenuous than a sunbed by the pool. So we pick the best afternoon for each outing, so everyone who wants to go travels together, and we organise the transport. It's around €30 per person return, depending on how many are going, and you only pay if you join. That way nobody pays for a trip they'd rather skip. Entry fees and food are paid locally.",
   },
   {
     question: "How and when do I pay?",
@@ -228,9 +228,9 @@ export async function LocalDink({ currency }: { currency: Currency }) {
               className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-lg"
             />
             <p className="text-sm text-stone">
-              Afternoon outings: <TownLink town="sitges" lang="en-GB">Sitges</TownLink>,{" "}
+              Optional afternoon outings: <TownLink town="sitges" lang="en-GB">Sitges</TownLink>,{" "}
               <TownLink town="tarragona" lang="en-GB">Tarragona</TownLink> and{" "}
-              <TownLink town="reus" lang="en-GB">Reus</TownLink> are short train rides away, with a Dink Abroad host to show you around.
+              <TownLink town="reus" lang="en-GB">Reus</TownLink> are close by. We pick the afternoon and organise the transport; you decide on the day.
             </p>
           </div>
         </Container>
@@ -241,7 +241,7 @@ export async function LocalDink({ currency }: { currency: Currency }) {
         lang="en-GB"
         currency={currency}
         included={included}
-        notIncluded="flights, airport transfers, lunches, dinners, drinks and travel insurance."
+        notIncluded="flights, airport transfers, transport on the optional afternoon outings (around €30 per person return), lunches, dinners, drinks and travel insurance."
         terms={[
           "Prices are set in euros (EUR). Pound and dollar amounts are converted at the latest exchange rate, so they change with it.",
           "Limited to 16 players per retreat.",

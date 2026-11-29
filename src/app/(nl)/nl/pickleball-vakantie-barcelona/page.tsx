@@ -54,12 +54,12 @@ const reasons = [
     text: "Persoonlijke aandacht van de coaches en veel nieuwe speelpartners. Ideaal als je alleen reist.",
   },
   {
-    title: "Uitstapjes in de middag",
+    title: "Middagen zoals jij wilt",
     text: (
       <>
         <TownLink town="sitges" lang="nl">Sitges</TownLink>,{" "}
         <TownLink town="tarragona" lang="nl">Tarragona</TownLink> en{" "}
-        <TownLink town="reus" lang="nl">Reus</TownLink> liggen allemaal op een kort treinritje. Een host van Dink Abroad gaat mee, laat je de leukste plekjes zien en daarna ga je lekker je eigen gang.
+        <TownLink town="reus" lang="nl">Reus</TownLink> liggen allemaal dichtbij. We kiezen voor elk uitstapje een middag, zodat iedereen die mee wil samen gaat, en we regelen het vervoer (zo’n € 30 per persoon retour). Liever bij het zwembad blijven? Doe dat vooral: je betaalt alleen voor de uitstapjes waar je aan meedoet.
       </>
     ),
   },
@@ -74,17 +74,17 @@ const days = [
   {
     label: "Dag 2 · Zaterdag",
     title: "Training & vrij spel",
-    text: "Je eerste training van 90 minuten, gevolgd door vrij spel. De middag is van jou: blijf op het strand of pak met je host de trein naar Sitges.",
+    text: "Je eerste training van 90 minuten, gevolgd door vrij spel. De middag is van jou: blijf op het strand of ga mee met het optionele groepsuitje naar Sitges.",
   },
   {
     label: "Dag 3 · Zondag",
     title: "In de praktijk",
-    text: "De tweede training, daarna volop wedstrijden tegen steeds andere tegenstanders om het geleerde vast te zetten. ’s Middags ga je met je host relaxed naar het Romeinse Tarragona.",
+    text: "De tweede training, daarna volop wedstrijden tegen steeds andere tegenstanders om het geleerde vast te zetten. ’s Middags is er een optioneel groepsuitje naar het Romeinse Tarragona.",
   },
   {
     label: "Dag 4 · Maandag",
     title: "Toernooidag",
-    text: "Laat zien wat je kunt in een gezellig maar fanatiek toernooi met medereizigers en spelers uit de buurt. Je laatste middag breng je met je host door in Reus, of op het strand.",
+    text: "Laat zien wat je kunt in een gezellig maar fanatiek toernooi met medereizigers en spelers uit de buurt. Je laatste middag breng je door op het optionele uitstapje naar Reus, of op het strand.",
   },
   {
     label: "Dag 5 · Dinsdag",
@@ -100,7 +100,7 @@ const included = [
   "1 gezellig toernooi met medereizigers en locals",
   "Vrij spel op de banen",
   "Kleine groep van max. 16 spelers",
-  "3 relaxte middaguitstapjes naar Sitges, Tarragona en Reus, met een host van het Dink Abroad-team",
+  "Optionele middaguitstapjes naar Sitges, Tarragona en Reus, door ons gepland en geregeld",
   "Persoonlijke begeleiding door het Dink Abroad-team",
 ];
 
@@ -128,12 +128,12 @@ const faqs: FaqItem[] = [
   {
     question: "Wat is wel en niet inbegrepen?",
     answer:
-      "Inbegrepen: 4 nachten in een twin- of eenpersoonskamer, elke dag ontbijt, 2 trainingen, een toernooi, vrij spel en 3 middaguitstapjes met een host. Niet inbegrepen: vluchten, transfers van en naar het vliegveld, lunches, diners, drankjes, treinkaartjes en entreegelden tijdens de uitstapjes, en reisverzekering.",
+      "Inbegrepen: 4 nachten in een twin- of eenpersoonskamer, elke dag ontbijt, 2 trainingen, een toernooi, vrij spel en optionele middaguitstapjes die wij voor je regelen. Niet inbegrepen: vluchten, transfers van en naar het vliegveld, vervoer bij de optionele uitstapjes (zo’n € 30 per persoon retour), entreegelden, lunches, diners, drankjes en reisverzekering.",
   },
   {
-    question: "Zijn de middaguitstapjes rondleidingen?",
+    question: "Zijn de middaguitstapjes inbegrepen?",
     answer:
-      "Niet helemaal, en dat is juist de bedoeling. Iemand van het Dink Abroad-team gaat mee, zorgt dat iedereen de juiste trein neemt, laat je de leukste plekjes en het beste terras zien en laat je daarna in je eigen tempo rondkijken. Alle uitstapjes zijn optioneel: blijf je liever op het strand, prima. Treinkaartjes, entreegelden en eten betaal je ter plekke; die zijn niet inbegrepen.",
+      "Ze zijn optioneel, en dat is bewust. Sommige spelers willen Sitges, Tarragona en Reus zien, anderen willen niets inspannenders dan een ligbed bij het zwembad. Daarom kiezen we voor elk uitstapje de beste middag, zodat iedereen die mee wil samen reist, en regelen wij het vervoer. Dat kost zo’n € 30 per persoon retour, afhankelijk van het aantal deelnemers, en je betaalt alleen als je meegaat. Zo betaalt niemand voor een uitje dat hij liever overslaat. Entreegelden en eten betaal je ter plekke.",
   },
   {
     question: "Hoe en wanneer betaal ik?",
@@ -230,9 +230,9 @@ export default function PickleballVakantiePage() {
               className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-lg"
             />
             <p className="text-sm text-stone">
-              Middaguitstapjes: <TownLink town="sitges" lang="nl">Sitges</TownLink>,{" "}
+              Optionele middaguitstapjes: <TownLink town="sitges" lang="nl">Sitges</TownLink>,{" "}
               <TownLink town="tarragona" lang="nl">Tarragona</TownLink> en{" "}
-              <TownLink town="reus" lang="nl">Reus</TownLink> liggen op een kort treinritje, met een host van Dink Abroad die je de leukste plekjes laat zien.
+              <TownLink town="reus" lang="nl">Reus</TownLink> liggen dichtbij. Wij kiezen de middag en regelen het vervoer; jij beslist ter plekke.
             </p>
           </div>
         </Container>
@@ -242,7 +242,7 @@ export default function PickleballVakantiePage() {
         retreat={localDinkNl}
         lang="nl"
         included={included}
-        notIncluded="vluchten, transfers van en naar het vliegveld, lunches, diners, drankjes en reisverzekering."
+        notIncluded="vluchten, transfers van en naar het vliegveld, vervoer bij de optionele middaguitstapjes (zo’n € 30 per persoon retour), lunches, diners, drankjes en reisverzekering."
         terms={[
           "Alle prijzen in euro (EUR). Bedragen in ponden en dollars zijn indicaties tegen de actuele wisselkoers.",
           "Training in het Engels en Spaans.",

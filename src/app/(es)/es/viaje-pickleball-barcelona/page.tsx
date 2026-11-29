@@ -35,17 +35,17 @@ const days = [
   {
     label: "Día 2 · Sábado",
     title: "Entrenamiento y juego libre",
-    text: "Tu primera sesión de entrenamiento de 90 minutos, seguida de juego libre. La tarde es tuya: la playa, la piscina o una salida tranquila a Sitges con tu anfitrión.",
+    text: "Tu primera sesión de entrenamiento de 90 minutos, seguida de juego libre. La tarde es tuya: la playa, la piscina o la salida opcional en grupo a Sitges.",
   },
   {
     label: "Día 3 · Domingo",
     title: "Entrenamiento y tarde en Tarragona",
-    text: "Segunda sesión de entrenamiento y partidos contra rivales distintos. Por la tarde, si te apetece, acompaña a tu anfitrión en una salida tranquila a Tarragona, ciudad Patrimonio de la Humanidad cuyo anfiteatro romano mira directamente al Mediterráneo.",
+    text: "Segunda sesión de entrenamiento y partidos contra rivales distintos. Por la tarde, si te apetece, únete a la salida opcional a Tarragona, ciudad Patrimonio de la Humanidad cuyo anfiteatro romano mira directamente al Mediterráneo.",
   },
   {
     label: "Día 4 · Lunes",
     title: "Día de torneo",
-    text: "Un torneo divertido y competido con tus compañeros de viaje y jugadores locales. Por la tarde, relájate en la playa o acompaña a tu anfitrión a Reus, cuna de Gaudí y capital del vermut.",
+    text: "Un torneo divertido y competido con tus compañeros de viaje y jugadores locales. Por la tarde, relájate en la playa o únete a la salida opcional a Reus, cuna de Gaudí y capital del vermut.",
   },
   {
     label: "Día 5 · Martes",
@@ -84,7 +84,7 @@ const included = [
   "Desayuno bufé todas las mañanas",
   "4 comidas en grupo cuidadosamente seleccionadas",
   "Autocar privado de lujo para las excursiones y el traslado a Barcelona",
-  "3 salidas de tarde opcionales y tranquilas a Sitges, Tarragona y Reus con un anfitrión de Dink Abroad",
+  "Salidas de tarde opcionales a Sitges, Tarragona y Reus, planificadas y organizadas por nosotros",
   "Cata de vinos y cava en el Penedès",
   "Visitas guiadas a la Sagrada Família y al Park Güell",
   "Excursión al monasterio de Montserrat",
@@ -176,9 +176,9 @@ export default function ViajePickleballPage() {
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {[
-              { img: tarragona, alt: "Anfiteatro romano de Tarragona junto al Mediterráneo", name: "Tarragona", text: "Salida con anfitrión: ruinas romanas junto al mar" },
+              { img: tarragona, alt: "Anfiteatro romano de Tarragona junto al Mediterráneo", name: "Tarragona", text: "Salida opcional: ruinas romanas junto al mar" },
               { img: penedes, alt: "Viñedos ondulados en la región vinícola del Penedès", name: "Penedès", text: "Cata de vinos y cava" },
-              { img: sitges, alt: "La playa y la iglesia de Sitges en un día soleado", name: "Sitges", text: "Salida con anfitrión: el pueblo de los artistas" },
+              { img: sitges, alt: "La playa y la iglesia de Sitges en un día soleado", name: "Sitges", text: "Salida opcional: el pueblo de los artistas" },
             ].map((p) => (
               <figure key={p.name} className="group relative overflow-hidden rounded-[2rem]">
                 <Image
@@ -218,7 +218,7 @@ export default function ViajePickleballPage() {
         retreat={longHaulLobEs}
         lang="es"
         included={included}
-        notIncluded="vuelos, billetes de tren y entradas en las salidas a Sitges, Tarragona y Reus, propinas, gastos personales y las comidas aparte del desayuno diario y las 4 comidas en grupo incluidas."
+        notIncluded="vuelos, transporte (unos 30 € por persona ida y vuelta) y entradas en las salidas opcionales a Sitges, Tarragona y Reus, propinas, gastos personales y las comidas aparte del desayuno diario y las 4 comidas en grupo incluidas."
         terms={[
           "Depósito: el 20 % te reserva la plaza y se descuenta del precio total del viaje.",
           "Pago final: el resto se abona 60 días antes de la fecha de salida.",

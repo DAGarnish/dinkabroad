@@ -9,7 +9,7 @@ imageAlt: The seafront and church of Sant Bartomeu i Santa Tecla in Sitges
 keywords: sitges day trip, things to do in sitges, sitges from barcelona, sitges beaches, sitges costa daurada
 ---
 
-If Coma-ruga is the quiet corner of the Catalan coast, Sitges is its glamorous neighbour. Whitewashed lanes, a church perched above the sea, a string of beaches and a famously lively evening scene make it one of the most popular seaside towns in Spain. It's also an easy afternoon out from our base in [Coma-ruga](/blog/coma-ruga-guide-for-pickleball-players), and it's one of the hosted outings on our Local Dink retreat.
+If Coma-ruga is the quiet corner of the Catalan coast, Sitges is its glamorous neighbour. Whitewashed lanes, a church perched above the sea, a string of beaches and a famously lively evening scene make it one of the most popular seaside towns in Spain. It's also an easy afternoon out from our base in [Coma-ruga](/blog/coma-ruga-guide-for-pickleball-players), and it's one of the optional afternoon outings on our Local Dink retreat.
 
 ## Getting to Sitges
 
@@ -57,6 +57,6 @@ Sitges sits at the edge of the **Penedès**, Catalonia's wine country, and the v
 
 ## Explore Sitges with Dink Abroad
 
-On our five-day [Local Dink](/pickleball-holiday-barcelona) retreat, a Dink Abroad host takes the group to Sitges by train one afternoon, shows you their favourite spots, and leaves you free to wander. Mornings are for pickleball; afternoons are for places like this.
+On our five-day [Local Dink](/pickleball-holiday-barcelona) retreat, there's an optional group outing to Sitges one afternoon: we organise the transport, you travel together, and you're free to wander. Mornings are for pickleball; afternoons are for places like this, or the pool.
 
 Next in this series: [Roman Tarragona](/blog/tarragona-day-trip-from-coma-ruga). Questions about the retreats? [Send us an enquiry](/#enquire).

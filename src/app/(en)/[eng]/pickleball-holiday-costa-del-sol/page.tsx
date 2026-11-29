@@ -63,17 +63,17 @@ const localDinkDays = [
   {
     label: "Day 2 · Saturday",
     title: "Coaching, then Marbella & Puerto Banús",
-    text: "Your first 90-minute coaching session, followed by open play. In the afternoon, our minibus takes you and your host to Marbella's whitewashed old town and the Plaza de los Naranjos, then stroll along the superyachts and designer boutiques of Puerto Banús.",
+    text: "Your first 90-minute coaching session, followed by open play. In the afternoon, there's an optional group outing to Marbella's whitewashed old town and the Plaza de los Naranjos, then a stroll past the superyachts and designer boutiques of Puerto Banús.",
   },
   {
     label: "Day 3 · Sunday",
     title: "Coaching, then Benahavís",
-    text: "Coaching session number two, then match play to lock in what you've learned. In the afternoon, head into the hills with your host to Benahavís, a white village known as the dining capital of the Costa del Sol.",
+    text: "Coaching session number two, then match play to lock in what you've learned. In the afternoon, an optional outing into the hills to Benahavís, a white village known as the dining capital of the Costa del Sol.",
   },
   {
     label: "Day 4 · Monday",
     title: "Tournament, then Estepona",
-    text: "A fun, competitive tournament with your fellow travellers and local players. Spend the afternoon with your host in Estepona, whose flower-filled old town and colourful murals make it one of the prettiest towns on the coast.",
+    text: "A fun, competitive tournament with your fellow travellers and local players. Spend the afternoon by the pool, or join the optional outing to Estepona, whose flower-filled old town and colourful murals make it one of the prettiest towns on the coast.",
   },
   {
     label: "Day 5 · Tuesday",
@@ -91,7 +91,7 @@ const longHaulLobDays = [
   {
     label: "Day 2 · Saturday",
     title: "Coaching, then Marbella & Puerto Banús",
-    text: "Your first 90-minute coaching session and open play. In the afternoon, an optional outing with your host to Marbella's old town and the glamorous marina at Puerto Banús.",
+    text: "Your first 90-minute coaching session and open play. In the afternoon, an optional outing to Marbella's old town and the glamorous marina at Puerto Banús.",
   },
   {
     label: "Day 3 · Sunday",
@@ -101,7 +101,7 @@ const longHaulLobDays = [
   {
     label: "Day 4 · Monday",
     title: "Tournament, then Estepona",
-    text: "A fun, competitive tournament with your fellow travellers and local players. In the afternoon, relax by the pool or join your host in Estepona's flower-filled old town.",
+    text: "A fun, competitive tournament with your fellow travellers and local players. In the afternoon, relax by the pool or join the optional outing to Estepona's flower-filled old town.",
   },
   {
     label: "Day 5 · Tuesday",
@@ -136,7 +136,7 @@ const localDinkIncluded = [
   "2 × 90-minute coaching sessions, grouped by level",
   "A fun tournament with local players",
   "Open play on 8 floodlit courts",
-  "3 hosted afternoon outings, with transport: Marbella & Puerto Banús, Benahavís and Estepona",
+  "Optional afternoon outings to Marbella & Puerto Banús, Benahavís and Estepona, planned and organised for you",
   "Personal support from the Dink Abroad team",
 ];
 
@@ -160,7 +160,7 @@ const trips = [
     eyebrow: "Local Dink · 5 days · Friday to Tuesday",
     title: "Local Dink: a 5-day pickleball holiday on the Costa del Sol",
     intro:
-      "A long weekend for players from the UK and Europe. Mornings of coaching, match play and a tournament in Mijas; afternoons out along the coast with your host, transport included.",
+      "A long weekend for players from the UK and Europe. Mornings of coaching, match play and a tournament in Mijas; afternoons by the pool or out along the coast, the choice is yours.",
     days: localDinkDays,
     included: localDinkIncluded,
     bg: "",
@@ -186,7 +186,7 @@ const faqs: FaqItem[] = [
   {
     question: "What's the difference between Local Dink and Long-Haul Lob?",
     answer:
-      "Local Dink is 5 days, Friday to Tuesday: coaching, a tournament and afternoon outings to Marbella, Benahavís and Estepona. Long-Haul Lob is 9 days: the same pickleball, then two nights in Algeciras with day trips to Gibraltar and Tangier in Morocco, and two nights in Málaga with a flamenco evening and a day trip to Nerja, plus airport transfers and a farewell fiesta.",
+      "Local Dink is 5 days, Friday to Tuesday: coaching, a tournament and optional afternoon outings to Marbella, Benahavís and Estepona. Long-Haul Lob is 9 days: the same pickleball, then two nights in Algeciras with day trips to Gibraltar and Tangier in Morocco, and two nights in Málaga with a flamenco evening and a day trip to Nerja, plus airport transfers and a farewell fiesta.",
   },
   {
     question: "Where exactly will we play?",
@@ -207,6 +207,11 @@ const faqs: FaqItem[] = [
     question: "How is it different from your Barcelona retreats?",
     answer:
       "Our Barcelona retreats are on the Costa Daurada, an hour south of Barcelona, with a beachfront hotel and outings to Sitges, Tarragona and Reus. The Costa del Sol trips are in Andalusia, near Málaga, with outings to Marbella, Gibraltar, Tangier and Nerja and a milder winter, so they're a great choice for a pickleball holiday out of season.",
+  },
+  {
+    question: "Are the afternoon outings included?",
+    answer:
+      "They're optional, and that's deliberate. Some players want to see Marbella, Benahavís and Estepona; others want nothing more strenuous than a sunbed by the pool. So we pick the best afternoon for each outing, so everyone who wants to go travels together, and we organise the transport. It's around €30 per person return, depending on how many are going, and you only pay if you join. That way nobody pays for a trip they'd rather skip.",
   },
   {
     question: "Do I need my passport for Gibraltar and Morocco?",

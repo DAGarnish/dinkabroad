@@ -54,12 +54,12 @@ const reasons = [
     text: "Persönliche Betreuung durch die Trainer und viele neue Spielpartner. Ideal, wenn Sie allein reisen.",
   },
   {
-    title: "Ausflüge am Nachmittag",
+    title: "Nachmittage nach Lust und Laune",
     text: (
       <>
         <TownLink town="sitges" lang="de">Sitges</TownLink>,{" "}
         <TownLink town="tarragona" lang="de">Tarragona</TownLink> und{" "}
-        <TownLink town="reus" lang="de">Reus</TownLink> sind nur eine kurze Zugfahrt entfernt. Jemand aus dem Dink-Abroad-Team kommt mit, zeigt Ihnen die schönsten Ecken und lässt Sie dann in Ruhe bummeln.
+        <TownLink town="reus" lang="de">Reus</TownLink> liegen ganz in der Nähe. Wir wählen für jeden Ausflug einen Nachmittag, damit alle Interessierten gemeinsam fahren, und organisieren den Transport (ca. 30 € pro Person hin und zurück). Lieber am Pool entspannen? Nur zu: Sie zahlen nur für die Ausflüge, bei denen Sie mitkommen.
       </>
     ),
   },
@@ -74,17 +74,17 @@ const days = [
   {
     label: "Tag 2 · Samstag",
     title: "Training & freies Spiel",
-    text: "Ihre erste 90-minütige Trainingseinheit, danach freies Spiel. Der Nachmittag gehört Ihnen: Bleiben Sie am Strand oder fahren Sie in Begleitung mit dem Zug nach Sitges.",
+    text: "Ihre erste 90-minütige Trainingseinheit, danach freies Spiel. Der Nachmittag gehört Ihnen: Bleiben Sie am Strand oder kommen Sie beim optionalen Gruppenausflug nach Sitges mit.",
   },
   {
     label: "Tag 3 · Sonntag",
     title: "Ab in die Praxis",
-    text: "Die zweite Trainingseinheit, danach viele Matches gegen wechselnde Gegner, um das Gelernte zu festigen. Am Nachmittag geht es in Begleitung ganz entspannt ins römische Tarragona.",
+    text: "Die zweite Trainingseinheit, danach viele Matches gegen wechselnde Gegner, um das Gelernte zu festigen. Am Nachmittag gibt es einen optionalen Gruppenausflug ins römische Tarragona.",
   },
   {
     label: "Tag 4 · Montag",
     title: "Turniertag",
-    text: "Stellen Sie Ihr Können in einem lockeren, aber umkämpften Turnier mit Mitreisenden und Spielern aus der Region unter Beweis. Den letzten Nachmittag verbringen Sie in Begleitung in Reus oder am Strand.",
+    text: "Stellen Sie Ihr Können in einem lockeren, aber umkämpften Turnier mit Mitreisenden und Spielern aus der Region unter Beweis. Den letzten Nachmittag verbringen Sie beim optionalen Ausflug nach Reus oder am Strand.",
   },
   {
     label: "Tag 5 · Dienstag",
@@ -100,7 +100,7 @@ const included = [
   "1 lockeres Turnier mit Mitreisenden und Einheimischen",
   "Freies Spiel auf den Courts",
   "Kleine Gruppe mit max. 16 Spielern",
-  "3 entspannte Nachmittagsausflüge nach Sitges, Tarragona und Reus, begleitet vom Dink-Abroad-Team",
+  "Optionale Nachmittagsausflüge nach Sitges, Tarragona und Reus, von uns geplant und organisiert",
   "Persönliche Betreuung durch das Dink-Abroad-Team",
 ];
 
@@ -128,12 +128,12 @@ const faqs: FaqItem[] = [
   {
     question: "Was ist inklusive und was nicht?",
     answer:
-      "Inklusive: 4 Nächte im Zweibett- oder Einzelzimmer, tägliches Frühstück, 2 Trainingseinheiten, ein Turnier, freies Spiel und 3 begleitete Nachmittagsausflüge. Nicht inklusive: Flüge, Flughafentransfers, Mittag- und Abendessen, Getränke, Zugtickets und Eintritte bei den Ausflügen sowie Reiseversicherung.",
+      "Inklusive: 4 Nächte im Zweibett- oder Einzelzimmer, tägliches Frühstück, 2 Trainingseinheiten, ein Turnier, freies Spiel und optionale Nachmittagsausflüge, die wir für Sie organisieren. Nicht inklusive: Flüge, Flughafentransfers, Transport bei den optionalen Ausflügen (ca. 30 € pro Person hin und zurück), Eintritte, Mittag- und Abendessen, Getränke und Reiseversicherung.",
   },
   {
-    question: "Sind die Nachmittagsausflüge Führungen?",
+    question: "Sind die Nachmittagsausflüge inklusive?",
     answer:
-      "Nicht ganz, und genau das ist der Reiz. Jemand aus dem Dink-Abroad-Team kommt mit, sorgt dafür, dass alle den richtigen Zug nehmen, zeigt Ihnen die schönsten Ecken und die beste Bar und lässt Sie dann in Ihrem eigenen Tempo bummeln. Alle Ausflüge sind freiwillig: Wenn Sie lieber am Strand bleiben, ist das völlig in Ordnung. Zugtickets, Eintritte und Essen bezahlen Sie vor Ort; sie sind nicht inklusive.",
+      "Sie sind optional, und das mit Absicht. Manche Spieler möchten Sitges, Tarragona und Reus sehen, andere wollen nichts Anstrengenderes als eine Liege am Pool. Deshalb wählen wir für jeden Ausflug den besten Nachmittag, damit alle, die mitwollen, gemeinsam fahren, und wir organisieren den Transport. Er kostet je nach Teilnehmerzahl ca. 30 € pro Person hin und zurück, und Sie zahlen nur, wenn Sie mitkommen. So zahlt niemand für einen Ausflug, den er lieber auslässt. Eintritte und Essen bezahlen Sie vor Ort.",
   },
   {
     question: "Wie und wann bezahle ich?",
@@ -230,9 +230,9 @@ export default function PickleballUrlaubPage() {
               className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-lg"
             />
             <p className="text-sm text-stone">
-              Ausflüge am Nachmittag: <TownLink town="sitges" lang="de">Sitges</TownLink>,{" "}
+              Optionale Nachmittagsausflüge: <TownLink town="sitges" lang="de">Sitges</TownLink>,{" "}
               <TownLink town="tarragona" lang="de">Tarragona</TownLink> und{" "}
-              <TownLink town="reus" lang="de">Reus</TownLink> sind nur eine kurze Zugfahrt entfernt, mit Begleitung aus dem Dink-Abroad-Team, die Ihnen die schönsten Ecken zeigt.
+              <TownLink town="reus" lang="de">Reus</TownLink> liegen ganz in der Nähe. Wir wählen den Nachmittag und organisieren den Transport; Sie entscheiden spontan.
             </p>
           </div>
         </Container>
@@ -242,7 +242,7 @@ export default function PickleballUrlaubPage() {
         retreat={localDinkDe}
         lang="de"
         included={included}
-        notIncluded="Flüge, Flughafentransfers, Mittag- und Abendessen, Getränke und Reiseversicherung."
+        notIncluded="Flüge, Flughafentransfers, Transport bei den optionalen Nachmittagsausflügen (ca. 30 € pro Person hin und zurück), Mittag- und Abendessen, Getränke und Reiseversicherung."
         terms={[
           "Alle Preise in Euro (EUR). Beträge in Pfund und Dollar sind Richtwerte zum aktuellen Wechselkurs.",
           "Training auf Englisch und Spanisch.",

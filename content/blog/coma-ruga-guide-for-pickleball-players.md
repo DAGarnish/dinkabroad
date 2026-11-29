@@ -34,7 +34,7 @@ Pickleball takes up the mornings. Here's how to spend the rest of the day withou
 
 ## Day trips along the coast
 
-Coma-ruga's position on the coast is its secret weapon. All of these are easy half-day trips, and three of them are built into our Local Dink retreat as hosted afternoon outings:
+Coma-ruga's position on the coast is its secret weapon. All of these are easy half-day trips, and three of them are optional afternoon outings on our Local Dink retreat, with the transport organised for you:
 
 ### Tarragona
 

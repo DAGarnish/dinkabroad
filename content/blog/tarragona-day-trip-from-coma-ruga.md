@@ -54,6 +54,6 @@ Tarragona is one of the heartlands of the Catalan tradition of **castells**, hum
 
 ## See Tarragona with Dink Abroad
 
-Tarragona is one of the hosted afternoon outings on our five-day [Local Dink](/pickleball-holiday-barcelona) pickleball retreat. A member of the Dink Abroad team takes the group by train, points out the highlights and the best place for a drink, then leaves you to explore at your own pace.
+Tarragona is one of the optional afternoon outings on our five-day [Local Dink](/pickleball-holiday-barcelona) pickleball retreat. We organise the transport so everyone who's keen goes together, then you're free to explore at your own pace.
 
 Missed the last guide? Read about [Sitges](/blog/sitges-day-trip-from-coma-ruga). Next up: [the Penedès, Catalonia's cava country](/blog/penedes-cava-country-day-trip). Questions? [Send us an enquiry](/#enquire).

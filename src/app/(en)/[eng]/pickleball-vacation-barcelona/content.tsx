@@ -36,17 +36,17 @@ const days = [
   {
     label: "Day 2 · Saturday",
     title: "Coaching & open play",
-    text: "Your first 90-minute coaching session, followed by open play. The afternoon is yours: the beach, the pool or a relaxed outing to Sitges with your host.",
+    text: "Your first 90-minute coaching session, followed by open play. The afternoon is yours: the beach, the pool or our optional group outing to Sitges.",
   },
   {
     label: "Day 3 · Sunday",
     title: "Coaching & an afternoon in Tarragona",
-    text: "Coaching session number two and match play against different opponents. In the afternoon, there's the option of a relaxed outing with your host to Tarragona, a UNESCO World Heritage city whose Roman amphitheater looks straight out over the Mediterranean.",
+    text: "Coaching session number two and match play against different opponents. In the afternoon, there's an optional group outing to Tarragona, a UNESCO World Heritage city whose Roman amphitheater looks straight out over the Mediterranean.",
   },
   {
     label: "Day 4 · Monday",
     title: "Tournament day",
-    text: "A fun, competitive tournament with your fellow travelers and local players. In the afternoon, relax on the beach or join your host for an outing to Reus, Gaudí’s birthplace and the home of Catalan vermouth.",
+    text: "A fun, competitive tournament with your fellow travelers and local players. In the afternoon, relax on the beach or join the optional outing to Reus, Gaudí’s birthplace and the home of Catalan vermouth.",
   },
   {
     label: "Day 5 · Tuesday",
@@ -85,7 +85,7 @@ const included = [
   "Buffet breakfast every morning",
   "4 carefully selected group meals",
   "Private deluxe motor coach for day trips and the move to Barcelona",
-  "3 optional, relaxed afternoon outings to Sitges, Tarragona and Reus with a Dink Abroad host",
+  "Optional afternoon outings to Sitges, Tarragona and Reus, planned and organized for you",
   "Penedès wine & cava tasting",
   "Guided tours of the Sagrada Família and Park Güell",
   "Day trip to Montserrat Monastery",
@@ -180,9 +180,9 @@ export function LongHaulLob({ currency }: { currency: Currency }) {
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {[
-              { img: tarragona, alt: "Roman amphitheater of Tarragona beside the Mediterranean", name: "Tarragona", text: "Hosted outing: Roman ruins by the sea" },
+              { img: tarragona, alt: "Roman amphitheater of Tarragona beside the Mediterranean", name: "Tarragona", text: "Optional outing: Roman ruins by the sea" },
               { img: penedes, alt: "Rolling vineyards in the Penedès wine region", name: "Penedès", text: "Wine & cava tasting" },
-              { img: sitges, alt: "The beach and church of Sitges on a sunny day", name: "Sitges", text: "Hosted outing: artists' seaside town" },
+              { img: sitges, alt: "The beach and church of Sitges on a sunny day", name: "Sitges", text: "Optional outing: artists' seaside town" },
             ].map((p) => (
               <figure key={p.name} className="group relative overflow-hidden rounded-[2rem]">
                 <Image
@@ -223,7 +223,7 @@ export function LongHaulLob({ currency }: { currency: Currency }) {
         lang="en-US"
         currency={currency}
         included={included}
-        notIncluded="airfare, train tickets and entry fees on the afternoon outings to Sitges, Tarragona and Reus, tips, personal expenses, and meals other than daily breakfast and the 4 included group meals."
+        notIncluded="airfare, transport (around €30 per person round trip) and entry fees on the optional afternoon outings to Sitges, Tarragona and Reus, tips, personal expenses, and meals other than daily breakfast and the 4 included group meals."
         terms={[
           "Deposit: 20% reserves your place and is applied to the total trip price.",
           "Final payment: the balance is due 60 days before the trip start date.",

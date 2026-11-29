@@ -35,17 +35,17 @@ const days = [
   {
     label: "Tag 2 · Samstag",
     title: "Training & freies Spiel",
-    text: "Ihre erste 90-minütige Trainingseinheit, danach freies Spiel. Der Nachmittag gehört Ihnen: Strand, Pool oder ein entspannter Ausflug nach Sitges in Begleitung.",
+    text: "Ihre erste 90-minütige Trainingseinheit, danach freies Spiel. Der Nachmittag gehört Ihnen: Strand, Pool oder der optionale Gruppenausflug nach Sitges.",
   },
   {
     label: "Tag 3 · Sonntag",
     title: "Training & Nachmittag in Tarragona",
-    text: "Die zweite Trainingseinheit und Matches gegen wechselnde Gegner. Wer möchte, fährt am Nachmittag in Begleitung ganz entspannt nach Tarragona, UNESCO-Weltkulturerbe, dessen römisches Amphitheater direkt aufs Mittelmeer blickt.",
+    text: "Die zweite Trainingseinheit und Matches gegen wechselnde Gegner. Wer möchte, kommt am Nachmittag beim optionalen Ausflug nach Tarragona mit, UNESCO-Weltkulturerbe, dessen römisches Amphitheater direkt aufs Mittelmeer blickt.",
   },
   {
     label: "Tag 4 · Montag",
     title: "Turniertag",
-    text: "Ein lockeres, aber umkämpftes Turnier mit Mitreisenden und Spielern aus der Region. Am Nachmittag entspannen Sie am Strand oder fahren in Begleitung nach Reus, Gaudís Geburtsstadt und Heimat des katalanischen Wermuts.",
+    text: "Ein lockeres, aber umkämpftes Turnier mit Mitreisenden und Spielern aus der Region. Am Nachmittag entspannen Sie am Strand oder kommen beim optionalen Ausflug nach Reus mit, Gaudís Geburtsstadt und Heimat des katalanischen Wermuts.",
   },
   {
     label: "Tag 5 · Dienstag",
@@ -84,7 +84,7 @@ const included = [
   "Frühstücksbuffet jeden Morgen",
   "4 sorgfältig ausgewählte Gruppenessen",
   "Privater Luxusreisebus für die Ausflüge und die Fahrt nach Barcelona",
-  "3 freiwillige, entspannte Nachmittagsausflüge nach Sitges, Tarragona und Reus, begleitet vom Dink-Abroad-Team",
+  "Optionale Nachmittagsausflüge nach Sitges, Tarragona und Reus, von uns geplant und organisiert",
   "Wein- und Cava-Verkostung im Penedès",
   "Führungen durch die Sagrada Família und den Park Güell",
   "Ausflug zum Kloster Montserrat",
@@ -181,9 +181,9 @@ export default function PickleballReisePage() {
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {[
-              { img: tarragona, alt: "Römisches Amphitheater von Tarragona am Mittelmeer", name: "Tarragona", text: "Begleiteter Ausflug: römische Ruinen am Meer" },
+              { img: tarragona, alt: "Römisches Amphitheater von Tarragona am Mittelmeer", name: "Tarragona", text: "Optionaler Ausflug: römische Ruinen am Meer" },
               { img: penedes, alt: "Hügelige Weinberge in der Weinregion Penedès", name: "Penedès", text: "Wein- & Cava-Verkostung" },
-              { img: sitges, alt: "Strand und Kirche von Sitges an einem sonnigen Tag", name: "Sitges", text: "Begleiteter Ausflug: der Küstenort der Künstler" },
+              { img: sitges, alt: "Strand und Kirche von Sitges an einem sonnigen Tag", name: "Sitges", text: "Optionaler Ausflug: der Küstenort der Künstler" },
             ].map((p) => (
               <figure key={p.name} className="group relative overflow-hidden rounded-[2rem]">
                 <Image
@@ -223,7 +223,7 @@ export default function PickleballReisePage() {
         retreat={longHaulLobDe}
         lang="de"
         included={included}
-        notIncluded="Flüge, Zugtickets und Eintritte bei den Nachmittagsausflügen nach Sitges, Tarragona und Reus, Trinkgelder, persönliche Ausgaben und Mahlzeiten außer dem täglichen Frühstück und den 4 inklusiven Gruppenessen."
+        notIncluded="Flüge, Transport (ca. 30 € pro Person hin und zurück) und Eintritte bei den optionalen Nachmittagsausflügen nach Sitges, Tarragona und Reus, Trinkgelder, persönliche Ausgaben und Mahlzeiten außer dem täglichen Frühstück und den 4 inklusiven Gruppenessen."
         terms={[
           "Anzahlung: 20 % sichern Ihren Platz und werden auf den Reisepreis angerechnet.",
           "Restzahlung: fällig 60 Tage vor Reisebeginn.",

@@ -54,12 +54,12 @@ const reasons = [
     text: "Atención personal de los entrenadores y muchos compañeros de juego nuevos. Perfecto si vienes solo.",
   },
   {
-    title: "Excursiones por la tarde",
+    title: "Tardes a tu aire",
     text: (
       <>
         <TownLink town="sitges" lang="es">Sitges</TownLink>,{" "}
         <TownLink town="tarragona" lang="es">Tarragona</TownLink> y{" "}
-        <TownLink town="reus" lang="es">Reus</TownLink> están a un corto trayecto en tren. Un anfitrión de Dink Abroad te acompaña, te enseña sus rincones favoritos y luego paseas a tu aire.
+        <TownLink town="reus" lang="es">Reus</TownLink> están muy cerca. Elegimos una tarde para cada salida, para que todos los que se apunten vayan juntos, y organizamos el transporte (unos 30 € por persona ida y vuelta). ¿Prefieres quedarte en la piscina? Adelante: solo pagas las salidas a las que te apuntas.
       </>
     ),
   },
@@ -74,17 +74,17 @@ const days = [
   {
     label: "Día 2 · Sábado",
     title: "Entrenamiento y juego libre",
-    text: "Tu primera sesión de entrenamiento de 90 minutos, seguida de juego libre. La tarde es tuya: quédate en la playa o súbete al tren hasta Sitges con tu anfitrión.",
+    text: "Tu primera sesión de entrenamiento de 90 minutos, seguida de juego libre. La tarde es tuya: quédate en la playa o únete al grupo en la salida opcional a Sitges.",
   },
   {
     label: "Día 3 · Domingo",
     title: "A la práctica",
-    text: "Segunda sesión de entrenamiento y después muchos partidos contra rivales distintos para afianzar lo aprendido. Por la tarde, una escapada tranquila a la Tarragona romana con tu anfitrión.",
+    text: "Segunda sesión de entrenamiento y después muchos partidos contra rivales distintos para afianzar lo aprendido. Por la tarde, salida opcional en grupo a la Tarragona romana.",
   },
   {
     label: "Día 4 · Lunes",
     title: "Día de torneo",
-    text: "Pon a prueba lo aprendido en un torneo divertido y competido con tus compañeros de viaje y jugadores locales. Pasa la última tarde en Reus con tu anfitrión, o en la playa.",
+    text: "Pon a prueba lo aprendido en un torneo divertido y competido con tus compañeros de viaje y jugadores locales. Pasa la última tarde en la salida opcional a Reus, o en la playa.",
   },
   {
     label: "Día 5 · Martes",
@@ -100,7 +100,7 @@ const included = [
   "1 torneo amistoso con compañeros de viaje y jugadores locales",
   "Juego libre en las pistas",
   "Grupo reducido de máximo 16 jugadores",
-  "3 salidas de tarde tranquilas a Sitges, Tarragona y Reus, con un anfitrión del equipo de Dink Abroad",
+  "Salidas de tarde opcionales a Sitges, Tarragona y Reus, planificadas y organizadas por nosotros",
   "Atención personal del equipo de Dink Abroad",
 ];
 
@@ -123,12 +123,12 @@ const faqs: FaqItem[] = [
   {
     question: "¿Qué incluye y qué no?",
     answer:
-      "Incluye: 4 noches de alojamiento en habitación twin o individual, desayuno diario, 2 sesiones de entrenamiento, un torneo, juego libre y 3 salidas de tarde con anfitrión. No incluye: vuelos, traslados al aeropuerto, comidas, cenas, bebidas, billetes de tren y entradas en las salidas, ni seguro de viaje.",
+      "Incluye: 4 noches de alojamiento en habitación twin o individual, desayuno diario, 2 sesiones de entrenamiento, un torneo, juego libre y salidas de tarde opcionales organizadas por nosotros. No incluye: vuelos, traslados al aeropuerto, transporte en las salidas opcionales (unos 30 € por persona ida y vuelta), entradas, comidas, cenas, bebidas ni seguro de viaje.",
   },
   {
-    question: "¿Las salidas de la tarde son visitas guiadas?",
+    question: "¿Las salidas de la tarde están incluidas?",
     answer:
-      "No exactamente, y esa es la gracia. Alguien del equipo de Dink Abroad va con el grupo, se asegura de que todos cojan el tren correcto, te enseña sus rincones favoritos y el mejor sitio para tomar algo, y luego te deja pasear a tu aire. Todas las salidas son opcionales: si prefieres quedarte en la playa, perfecto. Los billetes de tren, las entradas y la comida se pagan allí y no están incluidos.",
+      "Son opcionales, y es a propósito. Hay jugadores que quieren conocer Sitges, Tarragona y Reus, y otros que no quieren hacer nada más cansado que tumbarse junto a la piscina. Por eso elegimos la mejor tarde para cada salida, para que todos los que quieran ir viajen juntos, y organizamos el transporte. Cuesta unos 30 € por persona ida y vuelta, según cuántos se apunten, y solo pagas si vas. Así nadie paga por una excursión que prefiere saltarse. Las entradas y la comida se pagan allí.",
   },
   {
     question: "¿Cómo y cuándo se paga?",
@@ -225,9 +225,9 @@ export default function VacacionesPickleballPage() {
               className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-lg"
             />
             <p className="text-sm text-stone">
-              Salidas de tarde: <TownLink town="sitges" lang="es">Sitges</TownLink>,{" "}
+              Salidas de tarde opcionales: <TownLink town="sitges" lang="es">Sitges</TownLink>,{" "}
               <TownLink town="tarragona" lang="es">Tarragona</TownLink> y{" "}
-              <TownLink town="reus" lang="es">Reus</TownLink> están a un corto trayecto en tren, con un anfitrión de Dink Abroad que te enseña lo mejor.
+              <TownLink town="reus" lang="es">Reus</TownLink> están muy cerca. Nosotros elegimos la tarde y organizamos el transporte; tú decides en el momento.
             </p>
           </div>
         </Container>
@@ -237,7 +237,7 @@ export default function VacacionesPickleballPage() {
         retreat={localDinkEs}
         lang="es"
         included={included}
-        notIncluded="vuelos, traslados al aeropuerto, comidas, cenas, bebidas y seguro de viaje."
+        notIncluded="vuelos, traslados al aeropuerto, transporte en las salidas de tarde opcionales (unos 30 € por persona ida y vuelta), comidas, cenas, bebidas y seguro de viaje."
         terms={[
           "Todos los precios están en euros (EUR). Los importes en libras y dólares son aproximados, al tipo de cambio más reciente.",
           "Máximo 16 jugadores por retiro.",

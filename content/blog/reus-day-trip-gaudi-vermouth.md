@@ -9,11 +9,11 @@ imageAlt: Casa Navàs, the modernista house by Lluís Domènech i Montaner on th
 keywords: reus day trip, things to do in reus, gaudi reus, reus vermouth, reus modernisme, costa daurada
 ---
 
-Most people who visit the Costa Daurada head for the beaches. Fewer make it a few kilometres inland to **Reus**, and that's a shame. This handsome market town is the home town of Antoni Gaudí, has one of the richest collections of modernista architecture in Catalonia, and takes its vermouth very seriously. It's a perfect slow afternoon away from the courts, and one of the hosted outings on our retreat in [Coma-ruga](/blog/coma-ruga-guide-for-pickleball-players).
+Most people who visit the Costa Daurada head for the beaches. Fewer make it a few kilometres inland to **Reus**, and that's a shame. This handsome market town is the home town of Antoni Gaudí, has one of the richest collections of modernista architecture in Catalonia, and takes its vermouth very seriously. It's a perfect slow afternoon away from the courts, and one of the optional afternoon outings on our retreat in [Coma-ruga](/blog/coma-ruga-guide-for-pickleball-players).
 
 ## Getting there
 
-Reus sits just inland from Tarragona and is easy to reach from the coast. On our Local Dink retreat, your host handles the route there and back, so all you need to do is turn up.
+Reus sits just inland from Tarragona and is easy to reach from the coast. On our Local Dink retreat, we organise the transport there and back, so all you need to do is turn up.
 
 ## Gaudí's home town
 
@@ -49,6 +49,6 @@ Lunch is the main meal here, and many restaurants offer a good-value *menú del 
 
 ## Visit Reus with Dink Abroad
 
-Reus is the final hosted outing on our five-day [Local Dink](/pickleball-holiday-barcelona) retreat, on the afternoon after the tournament. Your host takes the group, shows you the highlights and the best spot for a vermouth, then leaves you free to explore.
+Reus is the last optional outing on our five-day [Local Dink](/pickleball-holiday-barcelona) retreat, on the afternoon after the tournament. We organise the transport so everyone who fancies it travels together, then you're free to explore, vermouth in hand.
 
 Catch up on the rest of this series: [Sitges](/blog/sitges-day-trip-from-coma-ruga), [Tarragona](/blog/tarragona-day-trip-from-coma-ruga) and [the Penedès](/blog/penedes-cava-country-day-trip). Questions? [Send us an enquiry](/#enquire).
