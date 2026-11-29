@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
   // English-only pages (no translations yet, so no hreflang alternates).
-  const englishOnly = ["/pickleball-holiday-costa-del-sol"].map((path) => ({
+  const englishOnly = ["/pickleball-holiday-costa-del-sol", "/pickleball-holiday-algarve"].map((path) => ({
     url: absoluteUrl(path),
     changeFrequency: "weekly" as const,
     priority: 0.8,

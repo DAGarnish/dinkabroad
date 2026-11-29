@@ -15,6 +15,7 @@ const englishPages: Record<string, boolean> = {
   "/pickleball-holiday-barcelona": true,
   "/pickleball-vacation-barcelona": true,
   "/pickleball-holiday-costa-del-sol": false,
+  "/pickleball-holiday-algarve": false,
   "/photo-credits": false,
 };
 
@@ -63,6 +64,7 @@ export const config = {
     "/pickleball-holiday-barcelona",
     "/pickleball-vacation-barcelona",
     "/pickleball-holiday-costa-del-sol",
+    "/pickleball-holiday-algarve",
     "/photo-credits",
     "/blog",
     "/blog/:path*",

@@ -31,8 +31,8 @@ export function language(lang: Lang) {
 }
 
 export type RetreatChoice = "Local Dink" | "Long-Haul Lob";
-/** Where the retreat runs. Only the English site offers a choice for now, as the Costa del Sol page is English only. */
-export type Destination = "Costa Daurada" | "Costa del Sol";
+/** Where the retreat runs. Only the English site offers a choice for now, as the newer destination pages are English only. */
+export type Destination = "Costa Daurada" | "Costa del Sol" | "Algarve";
 
 const en = {
   home: "/",
@@ -56,6 +56,7 @@ const en = {
       { href: "/pickleball-holiday-barcelona", label: "Local Dink: pickleball holiday (UK & Europe)" },
       { href: "/pickleball-vacation-barcelona", label: "Long-Haul Lob: pickleball vacation (USA & Canada)" },
       { href: "/pickleball-holiday-costa-del-sol", label: "Coming soon: pickleball holiday on the Costa del Sol" },
+      { href: "/pickleball-holiday-algarve", label: "Coming soon: pickleball holiday on the Algarve & Seville" },
       { href: "/blog", label: "Blog: pickleball travel guides" },
     ],
     baseCamp: "Base camp",

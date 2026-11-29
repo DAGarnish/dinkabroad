@@ -19,6 +19,11 @@ const credits = [
   ["Tarragona amphitheatre", "Ad Meskens", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Tarragona_amphitheatre_01.jpg"],
   ["Penedès vineyards", "Angela Llop", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Vinyes_de_Tardor,_Pontons,_Alt_Pened%C3%A8s_-_51621982488.jpg"],
   ["Casa Navàs, Reus", "Pitxiquin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Casa_Nav%C3%A0s_des_de_la_Pla%C3%A7a_del_Mercadal.jpg"],
+  ["Algar Seco rocks, Carvoeiro", "Jules Verne Times Two", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Algar_Seco_rocks,_Carvoeiro,_Portugal_julesvernex2-3.jpg"],
+  ["Benagil sea cave", "David Ceballos", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Algar_de_Benagil,_O_Algarve_20210713_111259_(51615818880).jpg"],
+  ["Old bridge, Tavira", "Marc Ryckaert", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Tavira_Ponte_Romana_R01.jpg"],
+  ["La Giralda, Seville", "Diliff", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:La_Giralda,_Seville,_Spain_-_Sep_2009.jpg"],
+  ["Cádiz Cathedral", "Axel Cotón Gutiérrez", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Catedral_de_C%C3%A1diz_02.jpg"],
 ];
 
 export default async function PhotoCredits({ params }: { params: Promise<{ eng: string }> }) {

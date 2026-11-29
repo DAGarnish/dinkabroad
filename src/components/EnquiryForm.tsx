@@ -38,11 +38,11 @@ const initialState: EnquiryState = { status: "idle" };
 
 export function EnquiryForm({ lang, defaultRetreat = "", defaultDestination = "", defaultPhoneCode = "+44" }: Props) {
   const t = ui(lang).form;
-  // The Costa del Sol page is English only for now, so only the English form asks which coast.
+  // The newer destination pages are English only for now, so only the English form asks where.
   const asksDestination = siteOf(lang) === "en";
   const [destination, setDestination] = useState(defaultDestination);
-  // The start-date picker lists Costa Daurada dates; Costa del Sol dates aren't set yet.
-  const showDates = destination !== "Costa del Sol";
+  // The start-date picker lists Costa Daurada dates; the newer destinations have no dates yet.
+  const showDates = destination !== "Costa del Sol" && destination !== "Algarve";
   const [state, action, pending] = useActionState(submitEnquiry, initialState);
   // The success state we've already moved on from, so the empty form shows again.
   const [dismissed, setDismissed] = useState<EnquiryState | null>(null);
@@ -122,9 +122,10 @@ export function EnquiryForm({ lang, defaultRetreat = "", defaultDestination = ""
               onChange={(e) => setDestination(e.target.value as Destination | "")}
               className={input}
             >
-              <option value="">Where? Costa Daurada or Costa del Sol</option>
+              <option value="">Which destination?</option>
               <option value="Costa Daurada">Costa Daurada, near Barcelona</option>
               <option value="Costa del Sol">Costa del Sol, near Málaga</option>
+              <option value="Algarve">Algarve, Portugal (& Seville)</option>
               <option value="Not sure yet">Not sure yet</option>
             </select>
           </label>
