@@ -12,7 +12,8 @@ import { Check, Container, SectionHeading } from "@/components/ui";
 import { englishLang, spell } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbSchema, faqSchema, organizationId } from "@/lib/schema";
-import { absoluteUrl } from "@/lib/site";
+import { notFound } from "next/navigation";
+import { absoluteUrl, algarveLive } from "@/lib/site";
 
 // English only for now, like the Costa del Sol page. The programme is set but dates and
 // prices aren't yet, so it's a register-your-interest page Google can index before launch.
@@ -233,6 +234,7 @@ const faqs: FaqItem[] = [
 ];
 
 export default async function AlgarvePage({ params }: { params: Promise<{ eng: string }> }) {
+  if (!algarveLive) notFound();
   const lang = englishLang((await params).eng);
   const s = (text: string) => spell(text, lang);
   const localFaqs = faqs.map((f) => ({ question: s(f.question), answer: s(f.answer) }));

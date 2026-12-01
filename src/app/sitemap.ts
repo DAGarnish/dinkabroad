@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { pageSets } from "@/lib/i18n";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, algarveLive } from "@/lib/site";
 import { getPosts } from "@/lib/blog";
 
 // Every page in every language, each listing its translations as hreflang alternates.
@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
   // English-only pages (no translations yet, so no hreflang alternates).
-  const englishOnly = ["/pickleball-holiday-costa-del-sol", "/pickleball-holiday-algarve"].map((path) => ({
+  const englishOnly = ["/pickleball-holiday-costa-del-sol", ...(algarveLive ? ["/pickleball-holiday-algarve"] : [])].map((path) => ({
     url: absoluteUrl(path),
     changeFrequency: "weekly" as const,
     priority: 0.8,

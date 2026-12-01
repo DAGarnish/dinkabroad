@@ -2,6 +2,8 @@
 // form). Page-specific copy lives in each page. en-US only overrides the few
 // strings that differ from British English.
 
+import { algarveLive } from "@/lib/site";
+
 export type Lang = "en-GB" | "en-US" | "es" | "fr" | "de" | "nl";
 
 // The language versions of the site (en-GB and en-US are both "en").
@@ -56,7 +58,9 @@ const en = {
       { href: "/pickleball-holiday-barcelona", label: "Local Dink: pickleball holiday (UK & Europe)" },
       { href: "/pickleball-vacation-barcelona", label: "Long-Haul Lob: pickleball vacation (USA & Canada)" },
       { href: "/pickleball-holiday-costa-del-sol", label: "Coming soon: pickleball holiday on the Costa del Sol" },
-      { href: "/pickleball-holiday-algarve", label: "Coming soon: pickleball holiday on the Algarve & Seville" },
+      ...(algarveLive
+        ? [{ href: "/pickleball-holiday-algarve", label: "Coming soon: pickleball holiday on the Algarve & Seville" }]
+        : []),
       { href: "/blog", label: "Blog: pickleball travel guides" },
     ],
     baseCamp: "Base camp",

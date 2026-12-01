@@ -1,3 +1,7 @@
+// The Algarve & Seville offering is built but hidden: its page 404s and nothing links to it.
+// Set to true to bring back the page, homepage card, footer link, form option and sitemap entry.
+export const algarveLive = false;
+
 export const site = {
   name: "Dink Abroad",
   url: "https://dinkabroad.com",

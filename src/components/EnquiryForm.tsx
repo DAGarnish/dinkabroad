@@ -3,6 +3,7 @@
 import { useActionState, useEffect, useState } from "react";
 import { submitEnquiry, type EnquiryState } from "@/app/actions";
 import { type Destination, type Lang, type RetreatChoice, siteOf, ui } from "@/lib/i18n";
+import { algarveLive } from "@/lib/site";
 import { StartDatePicker } from "./StartDatePicker";
 
 type Props = {
@@ -125,7 +126,7 @@ export function EnquiryForm({ lang, defaultRetreat = "", defaultDestination = ""
               <option value="">Which destination?</option>
               <option value="Costa Daurada">Costa Daurada, near Barcelona</option>
               <option value="Costa del Sol">Costa del Sol, near Málaga</option>
-              <option value="Algarve">Algarve, Portugal (& Seville)</option>
+              {algarveLive && <option value="Algarve">Algarve, Portugal (&amp; Seville)</option>}
               <option value="Not sure yet">Not sure yet</option>
             </select>
           </label>
